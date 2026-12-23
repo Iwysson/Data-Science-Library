@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img">
+<title>Data Science Library — Weekly paid orders and previous-week forecasts</title>
+<desc>Eight synthetic weeks. The previous-week prediction has a mean absolute error of three orders.</desc>
+<defs><linearGradient id="bg" x2="1" y2="0"><stop stop-color="#071628"/><stop offset="1" stop-color="#0a3049"/></linearGradient></defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="46" y="65" font-size="18" letter-spacing="3" fill="#64deeb">IWYSSON NASCIMENTO</text>
+<text x="44" y="141" font-size="48" font-weight="bold" fill="white">Data Science Library</text>
+<text x="47" y="190" font-size="24" fill="#c7d9ef">Books, research and practical notebooks</text>
+<text x="47" y="251" font-size="17" letter-spacing="2" fill="#78c6fa">PYTHON   /   SQL   /   MACHINE LEARNING</text>
+<path d="M630 33V267" stroke="#2f5269"/>
+<text x="690" y="48" font-size="18" fill="white">Weekly orders · synthetic data</text>
+<path d="M716 220h420" stroke="#35536b"/><text x="699" y="225" text-anchor="end" fill="#b7cadb" font-size="15">0</text>
+<path d="M716 172h420" stroke="#35536b"/><text x="699" y="177" text-anchor="end" fill="#b7cadb" font-size="15">8</text>
+<path d="M716 124h420" stroke="#35536b"/><text x="699" y="129" text-anchor="end" fill="#b7cadb" font-size="15">16</text>
+<path d="M716 76h420" stroke="#35536b"/><text x="699" y="81" text-anchor="end" fill="#b7cadb" font-size="15">24</text>
+<polyline points="776,148 836,136 896,154 956,124 1016,112 1076,130 1136,106" fill="none" stroke="#ffbd76" stroke-width="3" stroke-dasharray="7 5"/>
+<circle cx="776" cy="148" r="4" fill="#ffbd76"/>
+<circle cx="836" cy="136" r="4" fill="#ffbd76"/>
+<circle cx="896" cy="154" r="4" fill="#ffbd76"/>
+<circle cx="956" cy="124" r="4" fill="#ffbd76"/>
+<circle cx="1016" cy="112" r="4" fill="#ffbd76"/>
+<circle cx="1076" cy="130" r="4" fill="#ffbd76"/>
+<circle cx="1136" cy="106" r="4" fill="#ffbd76"/>
+<polyline points="716,148 776,136 836,154 896,124 956,112 1016,130 1076,106 1136,94" fill="none" stroke="#45e1df" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="716" cy="148" r="4" fill="#45e1df"/>
+<circle cx="776" cy="136" r="4" fill="#45e1df"/>
+<circle cx="836" cy="154" r="4" fill="#45e1df"/>
+<circle cx="896" cy="124" r="4" fill="#45e1df"/>
+<circle cx="956" cy="112" r="4" fill="#45e1df"/>
+<circle cx="1016" cy="130" r="4" fill="#45e1df"/>
+<circle cx="1076" cy="106" r="4" fill="#45e1df"/>
+<circle cx="1136" cy="94" r="4" fill="#45e1df"/>
+<text x="716" y="242" fill="#c7d9ef" font-size="14" text-anchor="middle">W1</text>
+<text x="776" y="242" fill="#c7d9ef" font-size="14" text-anchor="middle">W2</text>
+<text x="836" y="242" fill="#c7d9ef" font-size="14" text-anchor="middle">W3</text>
+<text x="896" y="242" fill="#c7d9ef" font-size="14" text-anchor="middle">W4</text>
+<text x="956" y="242" fill="#c7d9ef" font-size="14" text-anchor="middle">W5</text>
+<text x="1016" y="242" fill="#c7d9ef" font-size="14" text-anchor="middle">W6</text>
+<text x="1076" y="242" fill="#c7d9ef" font-size="14" text-anchor="middle">W7</text>
+<text x="1136" y="242" fill="#c7d9ef" font-size="14" text-anchor="middle">W8</text>
+<path d="M717 268h32" stroke="#45e1df" stroke-width="3"/><text x="759" y="273" font-size="16" fill="#cdf4f9">Paid orders</text>
+<path d="M916 268h32" stroke="#ffbd76" stroke-dasharray="7 5" stroke-width="3"/><text x="958" y="273" font-size="16" fill="#ffdbb6">Previous week</text></g></svg>
