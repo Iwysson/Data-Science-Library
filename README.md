@@ -45,7 +45,7 @@ The library is organized to support continuous learning, scientific investigatio
 
 | Resource | Description |
 |:---|:---|
-| 📚 [Technical Books](#-technical-books) | Books and academic references |
+| 📚 [Technical Books — 100 Titles](BOOKS.md) | Complete technical and scientific book catalogue |
 | 🗂️ [Knowledge Index](#️-knowledge-index) | Complete collection of technical categories |
 | 🔬 [Scientific Papers](18-Scientific-Papers/) | Research papers and scientific literature |
 | 🎓 [Theses and Dissertations](19-Theses-and-Dissertations/) | Graduate and doctoral research |
@@ -111,7 +111,44 @@ Levels refer to the suggested starting exercises in each category.
 
 ## 📚 Technical Books
 
-A selection of books and educational references organized by subject.
+<div align="center">
+
+<a href="BOOKS.md">
+  <img src="https://img.shields.io/badge/EXPLORE_THE_COMPLETE_LIBRARY-100_BOOKS-0891B2?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0F172A" alt="Explore the complete library"/>
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Foundations-25-22C55E?style=for-the-badge&labelColor=0F172A"/>
+<img src="https://img.shields.io/badge/Intermediate-51-EAB308?style=for-the-badge&labelColor=0F172A"/>
+<img src="https://img.shields.io/badge/Advanced-24-EF4444?style=for-the-badge&labelColor=0F172A"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/English-85-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Portuguese-15-059669?style=flat-square"/>
+<img src="https://img.shields.io/badge/Free_Reading-65-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Subject_Areas-10-7C3AED?style=flat-square"/>
+
+</div>
+
+---
+
+### 📖 Complete Book Collection
+
+The complete catalogue contains **100 technical and scientific books** organized across 10 subject areas and three difficulty levels.
+
+Each entry includes the title, author, edition or publication year, recommended learning level and links to the original source.
+
+The collection includes publications in English and Portuguese, with 65 titles offering a free reading option.
+
+**[📚 Browse all 100 technical books →](BOOKS.md)**
+
+---
+
+### ⭐ Selected References
+
+A selection of recommended books and educational references organized by subject.
 
 ### Mathematics and Statistics
 
@@ -253,7 +290,8 @@ Resources dedicated to competitive machine learning, experimental design and ana
 - [x] Establish the initial technical book collection.
 - [x] Include introductory computational exercises.
 - [x] Add Python and SQL notebook examples.
-- [ ] Expand the technical book catalogue.
+- [x] Expand the technical book catalogue to 100 titles.
+- [ ] Expand the technical book catalogue to 200 titles.
 - [ ] Add original book summaries and study notes.
 - [ ] Expand the scientific paper collection.
 - [ ] Include additional theses and dissertations.
